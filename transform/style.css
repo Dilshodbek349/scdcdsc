@@ -1,0 +1,148 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content:space-between;
+    text-decoration: none;
+   
+}
+ul  {
+   display: flex;
+   list-style-type: none;
+   gap: 40px;
+}
+a {
+    text-decoration: none;
+    font-family: Roboto;
+font-weight: 700;
+font-size: 12px;
+text-transform: uppercase;
+color: #333333;
+}
+header {
+    padding-top: 22px;
+    background-color: #F3D7B7;
+}
+.hero {
+    margin-top: 176px;
+}
+h1 {
+    width:447px;
+    font-family: Roboto;
+font-weight: 700;
+font-size: 64px;
+}
+p {
+    margin-top: 47px;
+    width: 464px;
+        font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+}
+.btn {
+    margin-top: 47px;
+    font-family: Roboto;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+text-align: center;
+background-color: #0A775F;
+padding: 16px 24px;
+border: none;
+border-radius: 100px;
+color: white;
+}
+.hero {
+    position: relative;
+    margin-top: 130px;
+    display: flex;
+    padding-bottom: 233px;
+    gap: 140px;
+    align-items: center;
+}
+.hero-right {
+    position: relative;
+}
+.first-img {
+    position: absolute;
+    top: -330px;
+    left: -100px;
+    z-index: 1;
+}
+.second-img {
+position: absolute;
+top: -230px;
+}
+.kl {
+    font-family: Roboto;
+font-weight: 700;
+font-size: 50px;
+text-align: center;
+font-variant: small-caps;
+margin: 0 auto;
+
+
+}
+main {
+    
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 117px;
+    align-items: center;
+ 
+
+}
+h3 {
+    font-family: Roboto;
+font-weight: 500;;
+font-size: 48px;
+font-variant: small-caps;
+padding-bottom: 2123xp;
+
+}
+.s {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.kp {
+    font-family: Roboto;
+font-weight: 700;
+font-size: 48px;
+font-variant: small-caps;
+
+}
+.main-2 {
+    display: flex;
+    justify-content: center;
+    gap: 318px;
+}
+.hero-8 {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    align-items: center;
+}
+.po {
+    font-family: Roboto;
+font-weight: 700;
+font-size: 50px;
+font-variant: small-caps;
+
+}
+
